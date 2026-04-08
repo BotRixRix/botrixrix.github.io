@@ -1,0 +1,53 @@
+.layout-grid {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    width: 100%;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 800px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #ffb400; 
+    color: white;
+}
+
+th, td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background-color: #fff5d7;
+}
+
+th {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9em;
+}
+
+.bold-text {
+    font-weight: bold;
+    color: #8b4513;
+}
+
+
+aside {
+    background: #fff3cc;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #d4a017;
+    height: max-content;
+}

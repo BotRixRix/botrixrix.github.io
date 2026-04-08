@@ -1,0 +1,26 @@
+.layout-grid {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    width: 100%;
+    flex: 1; 
+}
+
+aside {
+    background: #fff3cc;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #d4a017;
+    height: max-content;
+}
+
+
+h2 {
+    color: #8c6200;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}

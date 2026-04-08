@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #fcf9f2;
+    color: #333;
+}
+
+header {
+    background-color: #d4a017;
+    padding: 1rem 0;
+}
+
+.main-menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.main-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    display: block;
+}
+
+.main-menu a:hover {
+    background-color: #b38510;
+}
+
+.has-dropdown {
+    position: relative;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    background-color: #444;
+    list-style: none;
+    min-width: 220px;
+    z-index: 100;
+}
+
+.has-dropdown:hover .dropdown {
+    display: block;
+}
+
+.dropdown a {
+    padding: 12px;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #555;
+    display: block;
+    color: white;
+    text-decoration: none;
+}
+
+.miod-grid {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    flex: 1;
+    width: 100%;
+}
+
+main {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+aside {
+    background: #fff3cc;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #d4a017;
+    height: max-content;
+}
+
+h1 {
+    color: #8c6200;
+    border-bottom: 2px solid #d4a017;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    width: 100%;
+}
